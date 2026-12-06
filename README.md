@@ -3,7 +3,7 @@
 <div align="center">
 <img alt="Logo" height="50" src="https://raw.githubusercontent.com/grocy/grocy/master/public/img/logo.svg?sanitize=true" />
 <h2>Grocy Desktop</h2>
-<h3>A (Windows) desktop application wrapper for <a href="https://github.com/grocy/grocy">Grocy</a></h3>
+<h3>A Windows Desktop Application Wrapper for <a href="https://github.com/grocy/grocy">Grocy</a></h3>
 <em><h4>This is a hobby project by <a href="https://berrnd.de">Bernd Bestel</a></h4></em>
 </div>
 
@@ -11,25 +11,25 @@
 
 ## Questions / Help / Bug Reports / Feature Requests
 
-- General help and usage questions &rarr;  [r/grocy on Reddit](https://www.reddit.com/r/grocy)
-- Bug Reports and Feature Requests &rarr; [Issue Tracker](https://github.com/grocy/grocy-desktop/issues/new/choose)
+- Help & Usage Questions &rarr;  [r/grocy on Reddit](https://www.reddit.com/r/grocy)
+- Bug Reports & Feature Requests &rarr; [Issue Tracker](https://github.com/grocy/grocy-desktop/issues/new/choose)
 
 _Please don't send me private messages or call me regarding anything Grocy. I check the issue tracker and the subreddit pretty much daily, but don't provide any support beyond that._
 
-## How to install
+## How to Install
 
 - Classic installer
   - Just download and execute the [latest release setup](https://releases.grocy.info/latest-desktop), afterwards you will have a "Grocy" shortcut on your desktop.
-- Microsoft Store  
+- Microsoft Store
 <a href="https://apps.microsoft.com/detail/9NWB1TRNNKSF"><img src="https://github.com/grocy/grocy-desktop/raw/master/.github/publication_assets/microsoft-store-badge-en.png" alt="Get it from Microsoft" width="150px" /></a>
 
 Please note that user data is not automatically transfered when switching between the classic installer and the Microsoft Store version, please use the [backup/restore functionality](#how-to-backuprestore) to transfer your data.
 
-## How to update
+## How to Update
 
 Just download and execute the [latest release installer](https://releases.grocy.info/latest-desktop). When using the Microsoft Store version, updates happen automatically as usual.
 
-## How to backup/restore
+## How to Backup / Restore
 
 All user data can be exported and restored as a ZIP file (see the `Grocy` and `Barcode Buddy` (if enabled) menu in the top menu bar).
 
@@ -43,18 +43,18 @@ Any translation which once reached a completion level of 70 % will be included i
 
 Grocy Desktop and Grocy will automatically use the localization based on your system language, if available.
 
-## Barcode Buddy integration
+## Barcode Buddy Integration
 
 [Barcode Buddy](https://github.com/Forceu/barcodebuddy) is a community contributed barcode helper tool for Grocy and can be activated via `File -> Enable Barcode Buddy`.
 
-## External access
+## External Access
 
 Both, Grocy and Barcode Buddy (if enabled), can be optionally accessed from external machines, external access can be enabled via `File -> Enable external access` (please accept the native Windows firewall question accordingly).
 See the status bar for information about the URLs.
 
 _This should only be used in trusted (local) networks._
 
-## User data synchronization
+## User Data Synchronization
 
 If you want to have Grocy Desktop on more than one machine, you can enable synchronization of all user data via `File -> Enable user data synchronization`.
 All user data will be exported to the selected directory an closing the application and restored on application start (e. g. use any cloud-synced directory for that).
@@ -103,7 +103,7 @@ There is none. The progress of a specific bug/enhancement is always tracked in t
 
 ![Grocy Desktop](https://github.com/berrnd/grocy-desktop/raw/master/.github/publication_assets/grocy-desktop.png "Grocy Desktop")
 
-## How to build
+## How to Build
 
 You will need Visual Studio 2026. All dependencies are included, available via NuGet or will be downloaded at compile time (see the build events).
 The setup is built using [WiX Toolset v3.14.1](https://github.com/wixtoolset/wix3/releases), which should be installed along with the [Wix Toolset Visual Studio 2022 Extension](https://marketplace.visualstudio.com/items?itemName=WixToolset.WixToolsetVisualStudio2022Extension).
