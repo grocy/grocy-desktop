@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
 [assembly: AssemblyTitle("Grocy Desktop")]
-[assembly: AssemblyDescription("ERP beyond your fridge")]
+[assembly: AssemblyDescription("ERP Beyond Your Fridge")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Bernd Bestel")]
 [assembly: AssemblyProduct("Grocy")]
-[assembly: AssemblyCopyright("Licensed under the MIT license (Bernd Bestel 2018)")]
+[assembly: AssemblyCopyright("MIT License 2018-2026 Bernd Bestel (https://berrnd.de)")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
@@ -31,5 +31,5 @@ using System.Runtime.InteropServices;
 // You can specify all the values or you can default the Build and Revision Numbers
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("2.18.0.0")]
-[assembly: AssemblyFileVersion("2.18.0.0")]
+[assembly: AssemblyVersion("2.19.0.0")]
+[assembly: AssemblyFileVersion("2.19.0.0")]
